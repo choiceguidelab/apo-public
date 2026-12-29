@@ -14,8 +14,9 @@ consent from the copyright holder.
 
 ## Licensed features (paid)
 
-The export features — Excel audit, evidence, scoped and batch workbooks,
-action-plan exports, and applying changes to the device over its API —
+The export features — Excel audit, policy table, configuration comparison,
+evidence, scoped and batch workbooks, action-plan exports — and applying
+changes to the device over its API
 require a paid, perpetual, per-person license key purchased at
 https://choiceguidelab.com. Two tiers exist (Single Organization; MSP /
 Consultant). See [EULA.md](EULA.md) for the full terms governing the paid
