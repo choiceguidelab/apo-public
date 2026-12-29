@@ -1,20 +1,43 @@
-# APO Export License — End User License Agreement
+# APO License — End User License Agreement
 
 This End User License Agreement ("Agreement") governs your use of the paid
-Export License feature of APO ("the Software"), published by ChoiceGuideLab
-("Licensor"). By purchasing and activating a license key, you agree to the
-terms below.
+features of APO ("the Software"), listed in section 1 ("Licensed Features"),
+published by ChoiceGuideLab ("Licensor"). By purchasing and activating a
+license key, you agree to the terms below.
 
 ## 1. Grant of License
 
 Upon purchase, Licensor grants you a non-exclusive, non-transferable,
-perpetual license to activate and use the Excel workbook export feature of
-the Software. Each license key is for **one (1) named individual**. That person
+perpetual license to activate and use the Licensed Features of the Software.
+Each license key is for **one (1) named individual**. That person
 may install and activate it on **any machine they personally work from** — a
 laptop and a jump host on the customer site are one license, not two.
 
 The license may not be shared. If two people need to export at the same time,
 that is two licenses.
+
+### Licensed Features
+
+Both license tiers include:
+
+- **Exporting reports**
+  - the Excel audit workbook, including the action plan
+  - the policy tables read from a configuration, as an Excel workbook
+  - the comparison of two configurations, as an Excel workbook
+  - the configuration review evidence workbook
+  - the report for a single stored device
+  - the action plan as a CSV file or a Postman collection
+  - the results of changes applied to a device, as a file
+- **Applying changes to a FortiGate over its REST API**
+  - disabling the policies you select
+  - changing address objects and address groups, and undoing those changes
+
+The MSP / Consultant tier also includes:
+
+- reports for several devices in one run, from uploaded configurations or from
+  devices stored in the Software
+- report branding: your company name ("Prepared by") and your client's name in
+  exported workbooks
 
 ### License tiers
 
@@ -58,7 +81,7 @@ choiceguidelab@gmail.com within 14 days of purchase.
 
 ## 5. No warranty / limitation of liability
 
-The Software, including the Export License feature, is provided "as is"
+The Software, including the Licensed Features, is provided "as is"
 without warranty of any kind. Licensor's total liability under this Agreement
 shall not exceed the amount paid for the license key.
 
