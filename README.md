@@ -6,15 +6,15 @@ APO reads a FortiGate backup and tells you which policies to disable, review or 
 
 It is a single Windows program that runs on your PC. There is nothing to install and no account to create.
 
-**[Download APO.exe](https://github.com/choiceguidelab/apo-public/releases/latest/download/APO.exe)** · [Release notes](https://github.com/choiceguidelab/apo-public/releases) · [Buy a licence](https://choiceguidelab.com/apo-buy/)
+**[Download APO.exe](https://github.com/choiceguidelab/apo-public/releases/latest/download/APO.exe)** · [See what it does](https://choiceguidelab.com/apo/) · [Release notes](https://github.com/choiceguidelab/apo-public/releases) · [Buy a licence](https://choiceguidelab.com/apo-buy/)
 
-![Overview of the demo firewall: 14 policies, 13 need action, 7 shadowed](img/overview.png)
+![Results for the demo firewall: 13 of 14 policies need action, each with a grade, a reason and what to do](img/overview.png)
 
 ## Try it without your own config
 
 1. Download and run `APO.exe`. A browser tab opens at `http://127.0.0.1:5000`.
-2. Click **Explore with the demo device**. APO loads a made-up firewall with 14 policies and grades it.
-3. When you are ready, click **Bring in your own firewall** and choose a backup file.
+2. Click **Open this example**. APO loads a made-up firewall with 14 policies and grades it.
+3. When you are ready, drop your own backup file on the first screen.
 
 **Windows may warn you**, because the file has no code-signing certificate. Check it before you run it:
 
@@ -80,6 +80,8 @@ The free edition is for personal, educational and internal business use. See [LI
 
 **What does APO need to change address objects itself?** A licence, FortiOS 7.0 or later, and a REST API administrator with read/write access to Firewall and read access to everything else. You can undo the address changes from APO.
 
+**What does APO store, and when does it connect?** See the [security notice](SECURITY-NOTICE.md).
+
 ## Support
 
 choiceguidelab@gmail.com. Please do not send your configuration file.
@@ -95,7 +97,7 @@ APO 는 FortiGate 백업 파일을 읽어 끌 정책, 검토할 정책, 둘 정�
 **시작하기**
 
 1. [APO.exe 를 내려받아](https://github.com/choiceguidelab/apo-public/releases/latest/download/APO.exe) 실행하면 브라우저에 화면이 열립니다.
-2. **데모 장비로 둘러보기**를 누르면 설정 파일 없이도 결과를 볼 수 있습니다.
+2. **이 예시 열기**를 누르면 설정 파일 없이도 결과를 볼 수 있습니다.
 3. 코드 서명이 없어 윈도가 경고할 수 있습니다. 실행하기 전에 파일의 SHA-256 이 [SHA256SUMS.txt](https://github.com/choiceguidelab/apo-public/releases/latest/download/SHA256SUMS.txt) 와 같은지 확인하세요.
 
 **무료**: 정책 점검, 이유, 할 일 목록과 명령 복사, IP 대역 변경(새 설정 파일과 명령), 백업 비교, FortiOS 권고 확인
@@ -107,4 +109,4 @@ APO 는 FortiGate 백업 파일을 읽어 끌 정책, 검토할 정책, 둘 정�
 | 단일 조직 | $199 | 한 조직의 방화벽 |
 | MSP · 컨설턴트 | $699 | 모든 고객사, 여러 장비 일괄 보고, 보고서에 회사 이름 |
 
-구매: [choiceguidelab.com/apo-buy](https://choiceguidelab.com/apo-buy/) · 문의: choiceguidelab@gmail.com
+소개: [choiceguidelab.com/apo](https://choiceguidelab.com/apo/ko.html) · 보안 안내: [SECURITY-NOTICE.ko.md](SECURITY-NOTICE.ko.md) · 구매: [choiceguidelab.com/apo-buy](https://choiceguidelab.com/apo-buy/) · 문의: choiceguidelab@gmail.com
